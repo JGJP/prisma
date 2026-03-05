@@ -64,6 +64,7 @@ export class PrismaClientJsGenerator implements Generator {
       version: clientVersion,
       requiresEngines: [],
       requiresEngineVersion: enginesVersion,
+      postGenerateMessage: 'Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)',
     }
   }
 

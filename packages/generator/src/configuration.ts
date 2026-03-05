@@ -92,4 +92,5 @@ export type GeneratorManifest = {
   requiresEngines?: EngineType[]
   version?: string
   requiresEngineVersion?: string
+  postGenerateMessage?: string
 }
