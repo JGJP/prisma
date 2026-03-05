@@ -37,6 +37,7 @@ export class PrismaClientTsGenerator implements Generator {
       version: clientVersion,
       requiresEngines: [],
       requiresEngineVersion: enginesVersion,
+      postGenerateMessage: 'Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)',
     })
   }
 
